@@ -17,6 +17,6 @@ module.exports = [
   { link: 'https://vortify.xyz/', kind: 'Discord bot' },
   { link: 'https://voltimons.io/', kind: 'Stats' },
   { link: 'https://sandboxccu.com/', kind: 'Stats' },
-  { link: 'https://github.com/xRookieFight/VortexSync', kind: 'Studio' },
   { link: 'https://github.com/barbq205/blender-vortex', kind: 'Studio', name: 'Vortex Blender Addon' },
+  { link: 'https://github.com/xRookieFight/VortexSync', kind: 'Studio' },
 ];
