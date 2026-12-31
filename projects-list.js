@@ -19,4 +19,5 @@ module.exports = [
   { link: 'https://sandboxccu.com/', kind: 'Stats' },
   { link: 'https://github.com/barbq205/blender-vortex', kind: 'Studio', name: 'Vortex Blender Addon' },
   { link: 'https://github.com/xRookieFight/VortexSync', kind: 'Studio' },
+  { link: 'https://github.com/igakojp/Vortuber', kind: 'igakojp' },
 ];
