@@ -1,11 +1,7 @@
 name: Star codes
 
 on:
-  schedule:
-    - cron: '41 * * * *' # every hour
-  push:
-    paths: ['star-codes.js'] # and right after this file changes
-  workflow_dispatch: # and with the "Run workflow" button
+  workflow_dispatch: # only with the "Run workflow" button: the wiki doesn't answer GitHub (403)
 
 permissions:
   contents: write # to save star-codes.json
