@@ -7,7 +7,7 @@ The projects shown on Vorlity's Community projects page for Vortex.
 - `people.json`: who gets a custom profile picture, a banner or a badge in Vorlity. Change this one by hand, see below.
 - `live.json`: features that are paused, and messages in Vorlity's bell. Change this one by hand, see below.
 - `features.md`: the names to use when you pause a feature.
-- `star-codes.json`: the star codes Vorlity can fill in. GitHub reads them every hour from the [Vortex wiki](https://main.playvortex.wiki/Content_Creators), by its editors, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- `star-codes.json`: the star codes Vorlity can fill in. Made with `node star-codes.js` on a computer, because the wiki doesn't answer GitHub. They're from the [Vortex wiki](https://main.playvortex.wiki/Content_Creators), by its editors, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Adding someone to people.json
 

@@ -1,6 +1,6 @@
 // Gets every content creator's username and star code from the Vortex wiki and saves them in
 // star-codes.json, which Vorlity reads:  node star-codes.js
-// GitHub runs this every hour (.github/workflows/star-codes.yml). One request for the normal page.
+// Run it on a computer and upload star-codes.json: the wiki doesn't answer GitHub. One request for the normal page.
 // When the wiki doesn't answer or its table looks wrong, the old list stays.
 // The wiki's text is CC BY-SA 4.0, so wherever the list is shown it has to name the wiki.
 const fs = require('fs'), path = require('path');
