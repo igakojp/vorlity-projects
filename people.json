@@ -1,6 +1,10 @@
 {
-  "pictures": {},
-  "banners": {},
+  "pictures": {
+    93073: "https://i.ibb.co/Hp99H9J1/igakojp-discord-pfp.png"
+  },
+  "banners": {
+    93073: "https://i.ibb.co/CsMp5Hqs/igakojp-discord-banner.png"
+  },
   "famous": {},
   "developers": [],
   "contributors": [],
