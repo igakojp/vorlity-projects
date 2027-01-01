@@ -5,7 +5,9 @@
   "banners": {
     "93073": 709
   },
-  "famous": {},
+  "famous": {
+    "93073": "He created this extension"
+  },
   "developers": [
     "93073"
   ],
